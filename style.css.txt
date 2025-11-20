@@ -1,0 +1,48 @@
+:root{--bg:#071022;--accent:#2b9aef;--danger:#ff5252}
+*{box-sizing:border-box;font-family:system-ui,-apple-system,'Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans JP',sans-serif}
+html,body{height:100%;margin:0;background:var(--bg);color:#eaf2ff}
+.app-header{padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.03)}
+.app-header h1{margin:0;font-size:18px}
+.hint{font-size:12px;color:#9aa4b2;margin-top:6px}
+
+.main-grid{display:grid;grid-template-columns:1fr 360px;gap:12px;padding:12px;flex:1}
+.left{display:flex;flex-direction:column;gap:12px}
+.right{display:flex;flex-direction:column;gap:12px}
+
+.speed{font-size:56px;font-weight:800}
+.speed small{font-size:14px;opacity:0.9}
+.center-left{background:rgba(255,255,255,0.02);padding:10px;border-radius:8px}
+.row{display:flex;gap:12px;justify-content:space-between;margin:6px 0}
+.perm-row{display:flex;gap:8px;margin-top:10px}
+#start-ride,#motion-perm{padding:10px;border-radius:8px;border:0;background:var(--accent);color:#051827;font-weight:700}
+
+.modes{background:rgba(255,255,255,0.02);padding:8px;border-radius:8px}
+.mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mode-btn{padding:10px;border-radius:8px;border:0;background:#0b2340;color:#eaf2ff;font-weight:700}
+.mode-btn.active{background:#2b9aef;color:#052232}
+.turbo-row{display:flex;gap:8px;margin-top:8px;align-items:center}
+#turbo-btn{flex:1;padding:10px;border-radius:8px;border:0;background:var(--danger);color:#071022;font-weight:800}
+#turbo-count{width:48px;text-align:center;font-weight:700}
+
+.map-area{display:flex;flex-direction:column;gap:8px}
+#map{height:340px;border-radius:8px;border:1px solid rgba(255,255,255,0.03)}
+
+#mode-line{height:6px;background:var(--accent);width:100%;margin:8px 0;border-radius:4px}
+
+.bottom-bar{height:64px;background:#000;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:8px 12px;gap:12px}
+.battery-ui{width:240px;height:12px;background:#222;border-radius:8px;overflow:hidden}
+#battery-fill{height:100%;width:100%;background:linear-gradient(90deg,#7bd389,#6ea8fe)}
+
+.right-controls{display:flex;gap:8px;align-items:center}
+#clock,#temp{font-size:12px}
+
+/* responsive */
+@media(max-width:920px){
+  .main-grid{grid-template-columns:1fr 320px}
+  .speed{font-size:44px}
+}
+@media(max-width:720px){
+  .main-grid{grid-template-columns:1fr}
+  .right{order:2}
+  .left{order:1}
+}
